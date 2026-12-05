@@ -1,0 +1,18 @@
+{
+  "name": "product-fest-clone",
+  "version": "1.0.0",
+  "description": "1:1 clone of product-fest.ru",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node build.mjs",
+    "preview": "node server.mjs --dir dist"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.65.2"
+  }
+}
